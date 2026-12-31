@@ -1,7 +1,7 @@
 const HER_NAME = "My Love";
 const MESSAGE = `Thank you for making my year so special.
 Every day with you is my favorite day.
-I can't wait to make more memories with you in 2027.
+I can't wait to make more memories with you.
 I love you ❤️`;
 const FROM = "Your husband";
 // envelope
